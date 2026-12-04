@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * redact MCP multi-round-trip `inputResponses` when request redaction is enabled, without rewriting opaque `requestState` values
 * update the Debian container base to fix CVE-2026-109518 (apt) and CVE-2026-85091 (zlib)
 
+## [1.5.0](https://github.com/soulwhisper/mcp-guardrails/compare/v1.4.1...v1.5.0) (2026-12-04)
+
+
+### Features
+
+* **deps:** update grpc stack ( 1.85.4 → 1.86.0 ) ([#164](https://github.com/soulwhisper/mcp-guardrails/issues/164)) ([5e449ab](https://github.com/soulwhisper/mcp-guardrails/commit/5e449ab686d3a11f3e51ca3ef25351436b3de849))
+
 ## [1.4.1](https://github.com/soulwhisper/mcp-guardrails/compare/v1.4.0...v1.4.1) (2026-11-23)
 
 
